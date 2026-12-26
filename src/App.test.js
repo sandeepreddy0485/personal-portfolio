@@ -49,3 +49,14 @@ test("ongoing project status and confirmed project links are displayed correctly
 
   expect(screen.getByRole("heading", { name: "DevGuard – Distributed API Security Gateway" })).toBeInTheDocument();
 });
+
+test("renders the AI rainfall and drought project", () => {
+  render(<App />);
+
+  const project = screen.getByRole("heading", { name: "AI-Based Rainfall Prediction and Drought" }).closest("article");
+  expect(within(project).getByText(/drought-risk analysis/i)).toBeInTheDocument();
+  expect(within(project).getByRole("link", { name: /GitHub/ })).toHaveAttribute(
+    "href",
+    "https://github.com/sandeepreddy0485/rainfall-ai-project"
+  );
+});

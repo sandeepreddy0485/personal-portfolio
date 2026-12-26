@@ -359,6 +359,13 @@ function Projects() {
       github: "https://github.com/sandeepreddy0485/crop_prediction",
     },
     {
+      title: "AI-Based Rainfall Prediction and Drought",
+      badge: "AI Research Project",
+      description: "Full-stack rainfall forecasting and drought monitoring system using LSTM time-series forecasting with historical climate and rainfall data. Includes climate preprocessing, rainfall prediction, drought-risk analysis, data visualization, REST APIs, Docker support, and cloud deployment configuration.",
+      tech: "Python, LSTM, Scikit-learn, XGBoost, Pandas, NumPy, JavaScript, REST APIs, Docker",
+      github: "https://github.com/sandeepreddy0485/rainfall-ai-project",
+    },
+    {
       title: "Sri Raksha Hospital Management System",
       description: "Full-stack healthcare management website with structured content, secure JWT authentication, REST APIs, and responsive user-friendly navigation.",
       tech: "React, Vite, FastAPI, SQLAlchemy, Axios, PostgreSQL, JWT",
