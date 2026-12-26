@@ -360,7 +360,7 @@ function Projects() {
     },
     {
       title: "AI-Based Rainfall Prediction and Drought",
-      badge: "AI Research Project",
+      badge: "Rainfall & Drought Project",
       description: "Full-stack rainfall forecasting and drought monitoring system using LSTM time-series forecasting with historical climate and rainfall data. Includes climate preprocessing, rainfall prediction, drought-risk analysis, data visualization, REST APIs, Docker support, and cloud deployment configuration.",
       tech: "Python, LSTM, Scikit-learn, XGBoost, Pandas, NumPy, JavaScript, REST APIs, Docker",
       github: "https://github.com/sandeepreddy0485/rainfall-ai-project",
